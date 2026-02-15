@@ -1,0 +1,7 @@
+imePrezime = "Luka"
+dob = 15
+brojImenik = 12
+
+print("Ja sam " + imePrezime)
+print("Imam " + str(dob) + " godina.")
+print("Moj broj u imeniku je " + str(brojImenik))
